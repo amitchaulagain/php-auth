@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo systemctl status:*)",
+      "Bash(sudo postconf:*)",
+      "Bash(sudo apt install:*)",
+      "Read(//etc/dovecot/conf.d/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
